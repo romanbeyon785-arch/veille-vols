@@ -1,0 +1,30 @@
+{
+  "_README": "Copie ce fichier en 'config.json' et remplis les valeurs. config.json contient tes emails et ton mot de passe d'application : il ne doit JAMAIS être partagé ni versionné (il est dans .gitignore).",
+
+  "recherche": {
+    "origines_paris": ["CDG", "ORY", "BVA"],
+    "destination": "LIS",
+    "ville_depart_train": "Dijon",
+    "ville_correspondance_train": "Paris",
+    "fenetre_recherche_jours": 120,
+    "sejour_min_jours": 3,
+    "sejour_max_jours": 7,
+    "prix_max_vol_eur": 100,
+    "prix_max_train_eur": 100,
+    "marge_train_avant_vol_heures": 3
+  },
+
+  "aggregateur": {
+    "_note": "Optionnel : token Travelpayouts (gratuit) pour couvrir toutes les compagnies en plus de Ryanair. Laisser vide pour n'utiliser que Ryanair.",
+    "token": "",
+    "marker": ""
+  },
+
+  "email": {
+    "expediteur_gmail": "vous@gmail.com",
+    "mot_de_passe_application": "REMPLIR_ICI_mot_de_passe_application_gmail",
+    "destinataire_reel": "destinataire@example.com",
+    "destinataire_test": "vous@gmail.com",
+    "mode_test": true
+  }
+}
